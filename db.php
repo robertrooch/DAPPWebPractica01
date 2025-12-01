@@ -1,8 +1,7 @@
 <?php
-// db.php — conexión PDO a PostgreSQL
 $DB_HOST = 'localhost';
 $DB_NAME = 'crudphp';
-$DB_USER = 'postgres';     // <-- si tu usuario real es 'postgres', cámbialo aquí
+$DB_USER = 'postgres';    
 $DB_PASS = 'robert3ro';
 
 $dsn = "pgsql:host=$DB_HOST;dbname=$DB_NAME;port=5432";
